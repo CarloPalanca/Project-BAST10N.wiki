@@ -7,4 +7,4 @@ This documentation is maintained for educational and professional purposes.
 Use of this project implies agreement with the [MIT License](License) and compliance with the [Security Policy](Security-and-Safety).
 
 For inquiries, contact: [📧 carlocjpalanca@gmail.com](mailto:carlocjpalanca@gmail.com)  
-GitHub Repository: [Project-Hephaestus](https://github.com/CarloPalanca/Project-Hephaestus)
+GitHub Repository: [Project-BAST10N](https://github.com/CarloPalanca/Project-BAST10N)
